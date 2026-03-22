@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import Skills from './Skills'
+import LeadCapture from './LeadCapture'
 import './App.css'
 
 function App() {
@@ -116,6 +117,10 @@ function App() {
       <div className="ticks"></div>
 
       <Skills />
+
+      <div className="ticks"></div>
+
+      <LeadCapture />
 
       <div className="ticks"></div>
       <section id="spacer"></section>

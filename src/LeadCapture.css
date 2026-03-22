@@ -1,0 +1,316 @@
+#lead-capture {
+  padding: 4rem 1.5rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.lc-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.lc-badge {
+  display: inline-block;
+  background: #e8f4e8;
+  color: #2a6a2a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  margin-bottom: 0.75rem;
+}
+
+.lc-header h2 {
+  font-size: 1.75rem;
+  margin: 0.5rem 0;
+  color: var(--gray-1, #1a1a1a);
+}
+
+.lc-header p {
+  color: var(--gray-2, #555);
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Card */
+.lc-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Step indicator */
+.lc-steps {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.lc-steps::before {
+  content: '';
+  position: absolute;
+  top: 14px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: #e5e7eb;
+  z-index: 0;
+}
+
+.lc-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.lc-step-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  color: #888;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s;
+}
+
+.lc-step.active .lc-step-dot {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.lc-step.done .lc-step-dot {
+  background: #2a6a2a;
+  color: #fff;
+}
+
+.lc-step span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.lc-step.active span,
+.lc-step.done span {
+  color: #1a1a1a;
+}
+
+/* Form */
+.lc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.lc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.lc-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.lc-field input,
+.lc-field select {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  background: #fafafa;
+  transition: border-color 0.15s;
+  -webkit-appearance: none;
+}
+
+.lc-field input:focus,
+.lc-field select:focus {
+  outline: none;
+  border-color: #1a1a1a;
+  background: #fff;
+}
+
+.lc-field input.error,
+.lc-field select.error {
+  border-color: #d32f2f;
+}
+
+.lc-error {
+  font-size: 0.78rem;
+  color: #d32f2f;
+}
+
+.lc-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 500px) {
+  .lc-field-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Opt-in step */
+.lc-optin-intro {
+  font-size: 0.95rem;
+  color: #444;
+  background: #f8f9fb;
+  border-left: 3px solid #1a1a1a;
+  padding: 0.75rem 1rem;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 0.25rem;
+}
+
+.lc-privacy {
+  font-size: 0.75rem;
+  color: #888;
+  text-align: center;
+  margin: -0.5rem 0 0;
+}
+
+/* Button */
+.lc-btn {
+  padding: 0.8rem 1.5rem;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.lc-btn:hover {
+  background: #333;
+  transform: translateY(-1px);
+}
+
+.lc-btn-cta {
+  background: #1a5c1a;
+  font-size: 1rem;
+  padding: 0.9rem 2rem;
+  display: block;
+  text-align: center;
+}
+
+.lc-btn-cta:hover {
+  background: #2a7a2a;
+}
+
+/* Results */
+.lc-results {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.lc-results-intro {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.lc-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 500px) {
+  .lc-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.lc-metric {
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.lc-metric.highlight {
+  background: #1a1a1a;
+  border-color: #1a1a1a;
+}
+
+.lc-metric.highlight .lc-metric-value,
+.lc-metric.highlight .lc-metric-label {
+  color: #fff;
+}
+
+.lc-metric-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  line-height: 1;
+}
+
+.lc-metric-value.positive {
+  color: #1a7a1a;
+}
+
+.lc-metric-value.negative {
+  color: #d32f2f;
+}
+
+.lc-metric-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.lc-assumptions {
+  font-size: 0.78rem;
+  color: #888;
+  background: #f8f9fb;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+}
+
+.lc-cta-block {
+  background: #f0f7f0;
+  border: 1px solid #c3dfc3;
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.lc-cta-block p {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  color: #1a1a1a;
+}
+
+.lc-cta-sub {
+  font-size: 0.85rem !important;
+  color: #555 !important;
+  margin-bottom: 1.25rem !important;
+}
